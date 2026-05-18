@@ -1,0 +1,92 @@
+.app {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.app__main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.app__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 14px 20px;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.app__summary {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  padding-left: 4px;
+}
+
+@media (max-width: 768px) {
+  .app__main {
+    padding: 16px 14px;
+    gap: 14px;
+  }
+
+  .app__toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 12px 14px;
+  }
+}
+
+@media (max-width: 425px) {
+  .app__main {
+    padding: 12px 10px;
+    /* Extra bottom padding so FAB doesn't cover last card */
+    padding-bottom: 90px;
+  }
+}
+
+/* ── Floating Action Button (mobile only) ─────────── */
+.fab {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .app__main {
+    padding-bottom: 90px;
+  }
+
+  .fab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 24px;
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 24px rgba(79, 70, 229, 0.45);
+    z-index: 90;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .fab:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 32px rgba(79, 70, 229, 0.55);
+  }
+
+  .fab:active {
+    transform: scale(0.95);
+  }
+}

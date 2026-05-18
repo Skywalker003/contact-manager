@@ -1,0 +1,68 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 68px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.3);
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header__brand svg {
+  stroke: rgba(255, 255, 255, 0.9);
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.2));
+}
+
+.header__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.4px;
+}
+
+.header__add-btn {
+  background-color: #ffffff;
+  color: #4f46e5;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  letter-spacing: -0.1px;
+}
+
+.header__add-btn:hover {
+  background-color: #f5f3ff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+
+.header__add-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 16px;
+    height: 58px;
+  }
+
+  .header__title {
+    font-size: 1.05rem;
+  }
+
+  .header__add-btn {
+    display: none;
+  }
+}
