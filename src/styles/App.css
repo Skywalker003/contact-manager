@@ -48,7 +48,6 @@
 @media (max-width: 425px) {
   .app__main {
     padding: 12px 10px;
-    /* Extra bottom padding so FAB doesn't cover last card */
     padding-bottom: 90px;
   }
 }

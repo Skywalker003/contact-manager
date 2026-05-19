@@ -51,7 +51,6 @@
   background: #f5f3ff;
 }
 
-/* Name cell */
 .contact-row__name {
   display: flex;
   align-items: center;
@@ -80,7 +79,6 @@
   font-size: 0.9rem;
 }
 
-/* Truncation for long text cells */
 .contact-row__email,
 .contact-row__company {
   max-width: 200px;
@@ -89,7 +87,6 @@
   white-space: nowrap;
 }
 
-/* Action buttons */
 .contact-row__actions {
   display: flex;
   gap: 6px;

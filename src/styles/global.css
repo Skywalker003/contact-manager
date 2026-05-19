@@ -33,7 +33,6 @@ input, select, textarea {
   font-family: inherit;
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
